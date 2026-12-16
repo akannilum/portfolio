@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>abioro.dev – Software Engineer and Penetration Tester</title>
+<meta name="description" content="Software engineer and penetration tester. Django and React Native projects, the CamRecon CCTV and IoT exposure scanner, and solved web security labs. Open to remote work.">
+<meta name="theme-color" content="#101c2e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="abioro.dev – Software Engineer and Penetration Tester">
+<meta property="og:description" content="Software engineer and penetration tester. Django and React Native projects, the CamRecon CCTV and IoT exposure scanner, and solved web security labs. Open to remote work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+
+<style>
+:root{--bg:#f4f6f9;--ink:#101c2e;--muted:#51607a;--line:#d3dae5;--accent:#9a6416;--accent-bg:#fbefd8;--panel:#fff;--good:#1f6b4a;--s1:#c28a2b;--s2:#2563eb;--g1:rgba(59,130,246,.3);--g2:rgba(226,160,60,.3);--g3:rgba(139,92,246,.24);
+--serif:Georgia,"Iowan Old Style","Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1722;--ink:#e8edf4;--muted:#9aa8bd;--line:#26334a;--accent:#e6b25a;--accent-bg:#2a2214;--panel:#162133;--good:#6fd1a2;--s1:#f3c777;--s2:#8ab8ff;--g1:rgba(110,160,255,.26);--g2:rgba(243,199,119,.2);--g3:rgba(160,120,255,.24)}}
+:root[data-theme="dark"]{--bg:#0f1722;--ink:#e8edf4;--muted:#9aa8bd;--line:#26334a;--accent:#e6b25a;--accent-bg:#2a2214;--panel:#162133;--good:#6fd1a2;--s1:#f3c777;--s2:#8ab8ff;--g1:rgba(110,160,255,.26);--g2:rgba(243,199,119,.2);--g3:rgba(160,120,255,.24)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;font-size:17px;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:20px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;margin-right:auto}
+.mono{width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.bar nav{display:flex;gap:14px}
+.bar nav a{text-decoration:none;color:var(--muted)}
+.bar nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:1px solid var(--ink);border-radius:6px;text-decoration:none;font:inherit;font-weight:600;cursor:pointer;background:none;color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.page{max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{padding:64px 0 56px;display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:4px 14px;color:var(--muted);font-size:.92rem;margin-bottom:20px;background:var(--panel)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--good)}
+h1{font-family:var(--serif);font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:0 0 18px;max-width:17ch}
+.lead{color:var(--muted);font-size:1.1rem;max-width:52ch;margin:0 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.split{border:1px solid var(--ink);border-radius:10px;overflow:hidden;background:var(--panel)}
+.split div{padding:18px 20px}
+.split div+div{border-top:1px dashed var(--ink);background:var(--accent-bg)}
+.split h2{font-family:var(--serif);font-size:1.15rem;margin:0 0 6px;border:0;padding:0}
+.split p{margin:0;color:var(--muted);font-size:.97rem}
+section{padding:40px 0}
+h2.t{font-family:var(--serif);font-size:1.7rem;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:58ch}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.about p{margin:0 0 14px;max-width:60ch}
+.facts{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.facts li{padding-left:14px;border-left:3px solid var(--accent)}
+.facts b{display:block}
+.facts span{color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{min-width:0;transition:border-color .15s;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card.big{grid-column:1/-1;border:2px solid var(--accent);background:var(--accent-bg)}
+.card h3{font-family:var(--serif);font-size:1.25rem;margin:0}
+.card .k{color:var(--muted);font-size:.93rem;margin:0}
+.card p{margin:0}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.stack li{border:1px solid var(--line);border-radius:4px;padding:1px 9px;font-size:.86rem;background:var(--bg)}
+.card .btn{align-self:flex-start;margin-top:6px;padding:7px 14px}
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.tools h3{font-family:var(--serif);margin:0 0 8px;font-size:1.1rem}
+.steps{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:12px}
+.steps li::before{content:counter(s) ".";font-family:var(--serif);font-weight:700;color:var(--accent);font-size:1.2rem}
+.steps h3{margin:2px 0 4px;font-size:1.05rem}
+.steps p{margin:0;color:var(--muted);font-size:.95rem}
+dl{margin:0}dt{font-weight:700;margin-top:14px}dd{margin:2px 0 0;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.mail{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:.95rem}
+input,textarea,select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.note{color:var(--muted);font-size:.9rem;margin:0}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+dialog{max-height:calc(100dvh - 48px);overflow:auto;max-width:560px;width:calc(100% - 32px);border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink);padding:24px}
+dialog::backdrop{background:rgba(8,14,24,.6)}
+dialog h3{font-family:var(--serif);font-size:1.4rem;margin:0 0 4px}
+dialog ul.l{padding-left:20px;margin:12px 0}
+.tbtn{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;text-decoration:underline;padding:0}
+.cs{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}.cs h3{font-family:var(--serif);font-size:1.1rem;margin:0 0 6px;color:var(--accent)}.cs p,.cs ul{margin:0;max-width:52ch}.cs ul{padding-left:20px}.cs li{margin-bottom:4px}.cs .full{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px}
+.str{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;margin:0 0 32px;padding:0;list-style:none}.str li{border-left:3px solid var(--accent);padding:2px 0 2px 14px}.str b{display:block}.str span{color:var(--muted);font-size:.95rem}
+.labs{display:grid;grid-template-columns:1fr 1fr;gap:24px 32px}.labs h3{font-family:var(--serif);font-size:1.1rem;margin:0 0 4px;color:var(--accent)}.labs p{margin:0 0 8px;color:var(--muted);font-size:.93rem}.labs ul{margin:0 0 18px;padding:0;list-style:none}.labs li{padding:7px 0;border-bottom:1px solid var(--line)}.lv{font-size:.76rem;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:0 8px;margin-left:8px;white-space:nowrap}.labs .full{grid-column:1/-1}.lv.ex{background:var(--accent);color:var(--bg)}
+.bio{display:flex;gap:22px;align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:20px;margin:0 0 28px;max-width:760px}.photo{flex:0 0 112px;width:112px;height:112px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:var(--serif);font-size:1.6rem;font-weight:700;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.bio p{margin:0}
+.card:hover{border-color:var(--accent)}main{min-width:0}body{overflow-wrap:break-word}.skip{position:absolute;left:-999px;top:0}.skip:focus{left:12px;top:calc(env(safe-area-inset-top,0px) + 8px);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;z-index:40}
+.aurora{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.aurora i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(70px);animation:fl 24s ease-in-out infinite alternate}
+.aurora i:nth-child(1){background:var(--g1);left:-15vmax;top:-12vmax}
+.aurora i:nth-child(2){background:var(--g2);right:-18vmax;top:25vh;animation-duration:30s}
+.aurora i:nth-child(3){background:var(--g3);left:20vw;bottom:-28vmax;animation-duration:36s}
+@keyframes fl{to{transform:translate(6vmax,4vmax) scale(1.12)}}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.page{position:relative;z-index:1}
+.shine{background:linear-gradient(90deg,var(--accent),var(--s2),var(--accent));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:200% center}}
+.type{font-family:var(--serif);font-size:1.25rem;margin:0 0 14px;min-height:1.6em;color:var(--accent)}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--accent);margin-left:3px;vertical-align:-.15em;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s ease var(--d,0ms),transform .6s ease var(--d,0ms)}.rv.in{opacity:1;transform:none}
+.card{position:relative;overflow:hidden;border-top:4px solid var(--c,var(--accent));background:linear-gradient(160deg,color-mix(in srgb,var(--c,var(--accent)) 16%,var(--panel)),var(--panel) 75%)}
+.card.big{background:linear-gradient(160deg,var(--accent-bg),var(--panel))}
+.card:hover{box-shadow:0 14px 34px -14px var(--c,var(--accent))}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .2s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,-50%),color-mix(in srgb,var(--c,var(--accent)) 24%,transparent),transparent 70%)}
+.card:hover::after{opacity:1}
+.card .btn.solid{background:var(--c,var(--ink));border-color:var(--c,var(--ink));color:#fff}
+h2.t::after{content:"";display:block;width:64px;height:4px;border-radius:4px;margin-top:8px;background:linear-gradient(90deg,var(--accent),var(--s2))}
+.str li:nth-child(1),.steps li:nth-child(1){--c:#5b4bdb}.str li:nth-child(2),.steps li:nth-child(2){--c:#0e7490}.str li:nth-child(3),.steps li:nth-child(3){--c:#c2255c}.str li:nth-child(4),.steps li:nth-child(4){--c:#b4791f}.str li:nth-child(5){--c:#1f8a5b}.str li:nth-child(6){--c:#2563eb}
+.str li{border-left-color:var(--c,var(--accent))}.steps li{border-top-color:var(--c,var(--ink))}.steps li::before{color:var(--c,var(--accent))}
+.photo{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--accent),0 0 28px var(--g2)}
+.split{box-shadow:0 22px 50px -22px var(--g1)}
+@media (prefers-reduced-motion:reduce){.aurora i,.shine,.caret{animation:none}.rv{transition:none}}
+@media print{.rv{opacity:1!important;transform:none!important}.aurora,#fx{display:none}}
+@media (max-width:980px){.bar{flex-wrap:wrap;gap:8px 14px}.bar nav{order:3;width:100%;overflow-x:auto;white-space:nowrap;padding:2px 0 6px}.bar nav a{padding:6px 2px}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 104px)}}
+@media print{header,.cta,form,.tbtn,#copy,.skip{display:none}body{font-size:14px}.page{max-width:none}.card,.cs>div,.labs li{break-inside:avoid}}
+@media (max-width:820px){
+ .hero,.about,.contact{grid-template-columns:1fr;gap:28px}.hero{padding:32px 0 24px}section{padding:30px 0}
+ .grid,.tools,.cs,.str,.labs{grid-template-columns:1fr}.bio{flex-direction:column;align-items:flex-start}.steps{grid-template-columns:1fr 1fr}.page,.bar{padding-left:20px;padding-right:20px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#about">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div><canvas id="fx" aria-hidden="true"></canvas>
+<header><div class="bar">
+ <a class="mark" href="#top"><span class="mono">A</span>abioro.dev</a>
+ <nav aria-label="Sections"><a href="#about">About</a><a href="#work">Work</a><a href="#casestudy">Case study</a><a href="#tools">Skills</a><a href="#labs">Labs</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+ <a class="btn solid" href="mailto:akannilum@gmail.com">Email me</a>
+</div></header>
+
+<main class="page">
+<div class="hero">
+ <div>
+  <span class="pill"><span class="dot"></span>Open to remote roles</span>
+  <h1>I build secure software, then <span class="shine">I try to break it.</span></h1>
+  <p class="type"><span id="tw">Django backends</span><i class="caret"></i></p>
+  <p class="lead">Software engineer and penetration tester from Nigeria. I make web and mobile products with Django and React Native, and I test how they hold up against a real attacker.</p>
+  <div class="cta"><a class="btn solid" href="#work">See my work</a><a class="btn" href="https://github.com/akannilum" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/abioro-ismail-a13294340/" target="_blank" rel="noopener">LinkedIn</a></div>
+ </div>
+ <div class="split" aria-label="Two sides of my work">
+  <div><h2>Build</h2><p>Accounts, payments, mail, real-time calls and mobile apps, shipped end to end.</p></div>
+  <div><h2>Break</h2><p>Ethical hacking, and scanning CCTV and IoT devices for exposure before attackers find them.</p></div>
+ </div>
+</div>
+
+<section id="about">
+ <h2 class="t">About</h2>
+ <p class="sub">One person who understands both sides of security.</p>
+ <div class="bio"><div class="photo" id="photo"><img src="data:image/jpeg;base64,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" alt="Photo of Abioro" width="112" height="112"></div><p>Hi, I’m Abioro Ismail Akanni, a software engineer and penetration tester based in Nigeria. I write backends in Django and apps in React Native, and I practise ethical hacking on TryHackMe and PortSwigger. I also built CamRecon, a scanner for exposed CCTV and IoT devices. I’m looking for remote work where building and testing both matter.</p></div>
+ <div class="about">
+  <div>
+   <p>I’m a software engineer with a BSc in Computer Science. I write backends in Django and apps in React Native, and I care about the parts users never see: account types, rate limits and safe payments.</p>
+   <p>I also practise penetration testing. Knowing how products get attacked makes me a more careful builder, and knowing how they’re built makes my testing more useful.</p>
+   <p>I’m looking for remote work with a team that values both building and testing.</p>
+  </div>
+  <ul class="facts">
+   <li><b>Build</b><span>Python, Django, PostgreSQL, Redis, React Native, Expo, TypeScript</span></li>
+   <li><b>Test</b><span>Ethical hacking practice, exposure scanning, CVE mapping</span></li>
+   <li><b>Based in</b><span>Nigeria, working remotely</span></li>
+  </ul>
+ </div>
+</section>
+
+<section id="work">
+ <h2 class="t">Selected work</h2>
+ <p class="sub">Choose a project to see what I built and the stack behind it.</p>
+ <div class="grid">
+  <article class="card big" style="--c:#b4791f"><h3>CamRecon</h3><p class="k">CCTV and IoT exposure scanner</p>
+   <p>A web app for the Nigerian market that helps find CCTV and IoT devices left exposed online, with organisation accounts, device fingerprints and CVE mappings.</p>
+   <ul class="stack"><li>Django</li><li>PostgreSQL</li><li>Redis</li></ul>
+   <div class="cta"><button class="btn" data-p="camrecon" type="button">Details</button><a class="btn solid" href="https://camrecon.netlify.app" target="_blank" rel="noopener">Open live app</a></div></article>
+  <article class="card" style="--c:#5b4bdb"><h3>LeetXender</h3><p class="k">Six-in-one business suite · Backend developer</p><p>One account opens AI, CRM, mail, live support, projects and SMS.</p>
+   <ul class="stack"><li>Django</li><li>React Native</li><li>TypeScript</li></ul><div class="cta"><button class="btn" data-p="leet" type="button">Details</button><a class="btn solid" href="https://leetxender.com/" target="_blank" rel="noopener">Visit site</a></div></article>
+  <article class="card" style="--c:#0e7490"><h3>Telesleet</h3><p class="k">Telegram client with calls and push</p><p>A custom client that keeps sessions alive and delivers calls and alerts.</p>
+   <ul class="stack"><li>Telethon</li><li>Redis</li><li>Agora</li><li>Firebase</li></ul><button class="btn" data-p="tele" type="button">Details</button></article>
+  <article class="card" style="--c:#c2255c"><h3>SMMLEET</h3><p class="k">Social media marketing panel · Backend developer</p><p>Web and mobile services panel with crypto wallet funding.</p>
+   <ul class="stack"><li>Django</li><li>React Native</li></ul><div class="cta"><button class="btn" data-p="smm" type="button">Details</button><a class="btn solid" href="https://smmleet.com/en/" target="_blank" rel="noopener">Visit site</a></div></article>
+ </div>
+</section>
+
+<section id="casestudy">
+ <h2 class="t">Case study: CamRecon</h2>
+ <p class="sub">A self-initiated project: a web app that checks CCTV and IoT devices for exposure.</p>
+ <div class="cs">
+  <div><h3>The problem</h3><p>CCTV cameras, recorders and other IoT devices are often connected to the internet without their owners knowing how exposed they are. I built CamRecon for the Nigerian market so exposure can be found and fixed.</p></div>
+  <div><h3>What I built</h3><ul><li>Organisation accounts, so each team works with its own data</li><li>Device fingerprint records that identify what a device is</li><li>CVE mappings that link fingerprints to known vulnerabilities</li><li>An admin area to manage all of it</li></ul></div>
+  <div><h3>How it’s built</h3><p>Django on PostgreSQL, with Redis for background support. I set up the whole environment myself, including the database and the Redis service on Windows.</p></div>
+  <div><h3>Where it stands</h3><p>It’s live and I work on it alone, with no supervisor. It also forms the basis of my research proposal for further study in computer science.</p></div>
+  <div class="full"><a class="btn solid" href="https://camrecon.netlify.app" target="_blank" rel="noopener">Open the live app</a></div>
+ </div>
+</section>
+
+<section id="tools">
+ <h2 class="t">Skills and strengths</h2>
+ <p class="sub">What I’m good at, backed by things I’ve shipped, and the tools I use.</p>
+ <ul class="str">
+  <li><b>Backend ownership</b><span>I wrote the backends for LeetXender and SMMLEET, from account types to payments.</span></li>
+  <li><b>Real-time features</b><span>Telethon client pool, Redis command bus, Agora calls and Firebase push.</span></li>
+  <li><b>Payments and integrations</b><span>Fixed a live crypto wallet funding flow and connected third-party services.</span></li>
+  <li><b>Shipping mobile</b><span>App Store-compliant builds and release crash fixes in React Native.</span></li>
+  <li><b>Security mindset</b><span>Penetration testing practice and CVE mapping shape how I design and review code.</span></li>
+  <li><b>Self-driven</b><span>I built and set up CamRecon on my own, from the database to the live app.</span></li>
+ </ul>
+ <div class="tools">
+  <div><h3>Backend</h3><ul class="stack"><li>Python</li><li>Django</li><li>PostgreSQL</li><li>Redis</li></ul></div>
+  <div><h3>Mobile and web</h3><ul class="stack"><li>React Native</li><li>Expo</li><li>TypeScript</li></ul></div>
+  <div><h3>Services</h3><ul class="stack"><li>Firebase</li><li>Agora</li><li>Telethon</li><li>AWS basics</li></ul></div>
+  <div><h3>Security</h3><ul class="stack"><li>Ethical hacking</li><li>Exposure scanning</li><li>CVE mapping</li></ul></div>
+ </div>
+</section>
+
+<section id="labs">
+ <h2 class="t">Labs and practice</h2>
+ <p class="sub">Hands-on web security practice on training platforms built for legal, safe learning. I share each one on <a href="https://www.linkedin.com/in/abioro-ismail-a13294340/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+ <div class="labs">
+  <div>
+   <h3>Authentication</h3><p>PortSwigger Web Security Academy</p>
+   <ul><li>Username enumeration via different responses<span class="lv">Apprentice</span></li><li>Broken brute-force protection, multiple credentials per request<span class="lv ex">Expert</span></li><li>Broken brute-force protection, IP block<span class="lv">Practitioner</span></li></ul>
+   <h3>CSRF</h3><p>PortSwigger Web Security Academy</p>
+   <ul><li>Exploiting XSS to bypass CSRF defenses<span class="lv ex">Expert</span></li></ul>
+  </div>
+  <div>
+   <h3>Injection and XSS</h3><p>PortSwigger Web Security Academy</p>
+   <ul><li>Blind SQL injection with conditional responses<span class="lv">Practitioner</span></li><li>Reflected DOM XSS<span class="lv">Practitioner</span></li><li>DOM XSS in an AngularJS expression<span class="lv">Practitioner</span></li></ul>
+   <h3>Rooms completed</h3><p>TryHackMe, 2026</p>
+   <ul><li>Nmap: an in-depth look at scanning</li><li>Enumeration and Brute Force</li></ul>
+  </div>
+ </div>
+</section>
+
+<section id="process">
+ <h2 class="t">How I work</h2>
+ <p class="sub">A simple loop that puts security into the build.</p>
+ <ol class="steps">
+  <li><h3>Understand</h3><p>Get clear on users, roles and where money or data moves.</p></li>
+  <li><h3>Design</h3><p>Plan accounts, permissions and data before any screens.</p></li>
+  <li><h3>Build</h3><p>Ship web and mobile in small, reviewable pieces.</p></li>
+  <li><h3>Break</h3><p>Test it like an attacker would, then fix what turns up.</p></li>
+ </ol>
+</section>
+
+<section id="credentials">
+ <h2 class="t">Credentials</h2>
+ <dl>
+  <dt>BSc Computer Science</dt><dd>National Open University of Nigeria</dd>
+  <dt>Cyber Security certificate</dt><dd>Proxy Coding School</dd>
+  <dt>AWS Cloud bootcamp</dt><dd>ThinkCloudly, 22 to 26 September 2026. Certificate of participation, 5 hours of training.</dd>
+ </dl>
+</section>
+
+<section id="contact">
+ <h2 class="t">Let’s talk</h2>
+ <div class="contact">
+  <div>
+   <p class="sub">I’m open to remote roles and projects. Send a message and I’ll reply by email.</p>
+   <div class="mail"><a href="mailto:akannilum@gmail.com"><b>akannilum@gmail.com</b></a><button class="btn" id="copy" type="button">Copy</button></div>
+   <p class="note" id="cnote" aria-live="polite"></p>
+   <p><a href="https://github.com/akannilum" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/abioro-ismail-a13294340/" target="_blank" rel="noopener">LinkedIn</a></p>
+  </div>
+  <form id="f">
+   <div><label for="n">Name</label><input id="n" required autocomplete="name"></div>
+   <div><label for="t">What do you need?</label><select id="t"><option>Full-time role</option><option>Web platform</option><option>Mobile app</option><option>Security testing</option><option>Something else</option></select></div>
+   <div><label for="m">Message</label><textarea id="m" required></textarea></div>
+   <button class="btn solid" type="submit">Open in my email app</button>
+   <p class="note">This opens your email app with the message filled in.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<div class="page"><footer><span>© 2026 Abioro Ismail Akanni</span><span><a href="#top">Back to top</a> · <button class="tbtn" id="theme" type="button">Switch theme</button></span></footer></div>
+
+<dialog id="dlg" aria-labelledby="dt"><h3 id="dt"></h3><p class="k" id="dk" style="color:var(--muted);margin:0"></p><ul class="l" id="dl"></ul><ul class="stack" id="ds"></ul><p style="margin:16px 0 0"><button class="btn" id="close" type="button">Close</button></p></dialog>
+
+<script>
+(function(){
+var P={
+camrecon:{t:"CamRecon",k:"CCTV and IoT exposure scanner",l:["Organisation accounts with their own users","Device fingerprint records","CVE mapping models, managed in Django admin","Runs on PostgreSQL with Redis support","Live at camrecon.netlify.app"],s:["Django","PostgreSQL","Redis"]},
+leet:{t:"LeetXender",k:"Six-in-one business suite",l:["Wrote the backend that powers the platform","Built the organisation mail system with AI-assisted compose and read","Added organisation and individual account types across every sub-platform","Fixed release crashes in the mobile app after the New Architecture switch"],s:["Django","React Native","Expo SDK 54","TypeScript"]},
+tele:{t:"Telesleet",k:"Telegram client with calls and push",l:["Built a persistent Telethon client pool with a Redis command bus and rate limiter","Added Agora voice calls and Firebase push","Delivered typing indicators from end to end"],s:["Django","Telethon","Redis","Agora","Firebase"]},
+smm:{t:"SMMLEET",k:"Social media marketing panel",l:["Wrote the backend for the panel","Fixed the Heleket crypto wallet funding flow","Prepared an App Store-compliant mobile build","Redesigned the whole web and mobile experience"],s:["Django","React Native"]}};
+var d=document.getElementById("dlg");
+function el(i){return document.getElementById(i)}
+document.querySelectorAll("[data-p]").forEach(function(b){b.addEventListener("click",function(){
+ var p=P[b.dataset.p];el("dt").textContent=p.t;el("dk").textContent=p.k;
+ el("dl").innerHTML="";p.l.forEach(function(x){var li=document.createElement("li");li.textContent=x;el("dl").appendChild(li)});
+ el("ds").innerHTML="";p.s.forEach(function(x){var li=document.createElement("li");li.textContent=x;el("ds").appendChild(li)});
+ if(d.showModal){d.showModal()}else{d.setAttribute("open","")}})});
+el("close").addEventListener("click",function(){d.close()});
+d.addEventListener("click",function(e){if(e.target===d)d.close()});
+el("copy").addEventListener("click",function(){
+ var ok=function(){el("cnote").textContent="Email address copied."};
+ var no=function(){el("cnote").textContent="Copy didn’t work. Please select the address and copy it."};
+ try{navigator.clipboard.writeText("akannilum@gmail.com").then(ok,no)}catch(e){no()}});
+el("f").addEventListener("submit",function(e){e.preventDefault();
+ var s="Portfolio enquiry: "+el("t").value;
+ var b="Hi Abioro,\n\n"+el("m").value+"\n\nFrom: "+el("n").value;
+ window.location.href="mailto:akannilum@gmail.com?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(b)});
+el("theme").addEventListener("click",function(){var r=document.documentElement,
+ dk=window.matchMedia("(prefers-color-scheme: dark)").matches,c=r.getAttribute("data-theme")||(dk?"dark":"light");
+ r.setAttribute("data-theme",c==="dark"?"light":"dark")});
+})();
+</script>
+<script>
+(function(){
+var R=document.documentElement,rm=matchMedia("(prefers-reduced-motion: reduce)").matches,c1,c2;
+function col(){var g=getComputedStyle(R);c1=g.getPropertyValue("--s1").trim();c2=g.getPropertyValue("--s2").trim()}
+var io=("IntersectionObserver" in window&&!rm)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1}):null;
+if(io)document.querySelectorAll("section h2,.bio,.card,.str li,.steps li,.labs>div,.cs>div,.split").forEach(function(el,i){el.classList.add("rv");el.style.setProperty("--d",(i%4)*70+"ms");io.observe(el)});
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")})});
+var tw=document.getElementById("tw"),ph=["Django backends","React Native apps","Web security labs","CCTV and IoT exposure scanning"],pi=0,ci=ph[0].length,del=true;
+if(tw&&!rm){(function t(){var w=ph[pi],d=del?35:70;ci+=del?-1:1;tw.textContent=w.slice(0,ci);if(!del&&ci===w.length){del=true;d=1500}else if(del&&ci===0){del=false;pi=(pi+1)%ph.length;d=300}setTimeout(t,d)})()}
+var cn=document.getElementById("fx"),cx=cn.getContext("2d"),W,H,ps=[],tr=[];
+function size(){var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cn.width=W*d;cn.height=H*d;cx.setTransform(d,0,0,d,0,0);ps=[];for(var i=0,n=W<700?26:60;i<n;i++)ps.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.7,p:Math.random()*6.28,s:Math.random()*.02+.006,v:rm?0:Math.random()*.15+.03,k:i%2});col();if(rm)draw()}
+function star(x,y,r,a,f){cx.globalAlpha=a;cx.fillStyle=f;cx.beginPath();cx.moveTo(x,y-r*2.4);cx.lineTo(x+r*.45,y-r*.45);cx.lineTo(x+r*2.4,y);cx.lineTo(x+r*.45,y+r*.45);cx.lineTo(x,y+r*2.4);cx.lineTo(x-r*.45,y+r*.45);cx.lineTo(x-r*2.4,y);cx.lineTo(x-r*.45,y-r*.45);cx.closePath();cx.fill()}
+function draw(){cx.clearRect(0,0,W,H);ps.forEach(function(q){q.p+=q.s;q.y-=q.v;if(q.y<-8){q.y=H+8;q.x=Math.random()*W}star(q.x,q.y,q.r,.25+.6*Math.abs(Math.sin(q.p)),q.k?c1:c2)});tr=tr.filter(function(t){return t.l>0});tr.forEach(function(t){t.l-=.03;t.y+=t.v;star(t.x,t.y,t.r,Math.max(t.l,0),t.k?c1:c2)});cx.globalAlpha=1;if(!rm)requestAnimationFrame(draw)}
+addEventListener("pointermove",function(e){if(rm||e.pointerType==="touch"||tr.length>80||Math.random()>.5)return;tr.push({x:e.clientX+Math.random()*10-5,y:e.clientY,r:Math.random()*1.6+.8,l:1,v:Math.random()*.6+.2,k:Math.random()<.5?1:0})});
+addEventListener("resize",size);size();if(!rm)draw();
+document.getElementById("theme").addEventListener("click",function(){col();if(rm)draw()});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",function(){col();if(rm)draw()});
+})();
+</script>
+</body>
+</html>

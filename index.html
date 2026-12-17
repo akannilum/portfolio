@@ -291,10 +291,12 @@ footer{align-items:center}
   </div>
   <form id="f">
    <div><label for="n">Name</label><input id="n" required autocomplete="name"></div>
+   <div><label for="e">Your email</label><input id="e" type="email" required autocomplete="email"></div>
+   <div style="position:absolute;left:-9999px" aria-hidden="true"><input id="hp" tabindex="-1" autocomplete="off"></div>
    <div><label for="t">What do you need?</label><select id="t"><option>Full-time role</option><option>Web platform</option><option>Mobile app</option><option>Security testing</option><option>Something else</option></select></div>
    <div><label for="m">Message</label><textarea id="m" required></textarea></div>
-   <button class="btn solid" type="submit">Open in my email app</button>
-   <p class="note">This opens your email app with the message filled in.</p>
+   <button class="btn solid" id="fb" type="submit">Send message</button>
+   <p class="note" id="fs" role="status" aria-live="polite"></p>
   </form>
  </div>
 </section>
@@ -322,10 +324,19 @@ document.querySelectorAll("[data-p]").forEach(function(b){b.addEventListener("cl
 el("close").addEventListener("click",function(){d.close()});
 d.addEventListener("click",function(e){if(e.target===d)d.close()});
 
+var EJS={service:"service_1fcorcd",template:"template_fpwuxj6",key:"44yHdnzpFIKA85MKj"};
 el("f").addEventListener("submit",function(e){e.preventDefault();
- var s="Portfolio enquiry: "+el("t").value;
- var b="Hi Abioro,\n\n"+el("m").value+"\n\nFrom: "+el("n").value;
- window.location.href="mailto:akannilum@gmail.com?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(b)});
+ if(el("hp").value)return;
+ var st=el("fs"),bt=el("fb"),v={name:el("n").value,email:el("e").value,title:el("t").value,message:el("m").value,time:new Date().toLocaleString()};
+ if(!EJS.service||!EJS.template||!EJS.key){
+  var b="Hi Abioro,\n\n"+v.message+"\n\nFrom: "+v.name+" ("+v.email+")";
+  st.textContent="Opening your email app\u2026";
+  window.location.href="mailto:akannilum@gmail.com?subject="+encodeURIComponent("Portfolio enquiry: "+v.title)+"&body="+encodeURIComponent(b);return}
+ bt.disabled=true;st.textContent="Sending\u2026";
+ fetch("https://api.emailjs.com/api/v1.0/email/send",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service_id:EJS.service,template_id:EJS.template,user_id:EJS.key,template_params:v})})
+ .then(function(r){if(!r.ok)throw new Error(r.status);st.textContent="Thanks! Your message was sent. I\u2019ll reply by email.";el("f").reset()})
+ .catch(function(){st.textContent="Sorry, that didn\u2019t send. Please use the email icon below instead."})
+ .then(function(){bt.disabled=false})});
 (function(){var r=document.documentElement,b=el("theme"),m=matchMedia("(prefers-color-scheme: dark)"),sv=null;try{sv=localStorage.getItem("th")}catch(e){}
 function set(t){r.setAttribute("data-theme",t);b.setAttribute("aria-checked",String(t==="dark"))}
 set(sv||(m.matches?"dark":"light"));
